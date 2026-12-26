@@ -1,0 +1,2 @@
+match_code,return_leg_code,leg_preplanned,accepted,delivery_status,alternative_status,avoided_trip,charge_pkr
+RT-01,R12,yes,yes,delivered,separate_trip_confirmed,yes,2000
